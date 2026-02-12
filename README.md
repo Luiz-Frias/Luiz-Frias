@@ -29,6 +29,17 @@ It's turtles all the way down except the turtles are hexagonal and they compile.
 
 The common thread: everything I ship has a hexagonal architecture, strict dependency boundaries, and an almost pathological aversion to `unwrap()`. If the compiler can catch it, I refuse to find out at runtime.
 
+Better yet:
+
+    Step 1: Teach machines to read code.
+
+    Step 2: Let them think about it.
+
+    Step 3: Make them work together.
+
+  Totally normal behavior.
+
+
 <details>
 <summary><b>🦀 semantic-code-agx</b> — <i>find code by meaning, not grep</i></summary>
 <br/>
